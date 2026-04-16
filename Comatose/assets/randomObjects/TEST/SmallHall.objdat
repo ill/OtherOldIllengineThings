@@ -1,0 +1,33 @@
+3
+mesh
+1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1
+testMeshes/SmallHall
+1
+meshes/Hangar/sofloor3.illmat
+door
+-1 0 3.89414e-07 0
+0 1 0 0
+-3.89414e-07 0 -1 3
+0 0 0 1
+1
+2x2
+    2
+    Generic_Jamb objDat randomObjects/empty.objDat
+    Generic_Arch objDat randomObjects/TEST/Generic_Arch_Room_2x2.objDat
+0
+0
+door
+1 0 0 0
+0 1 0 0
+0 0 1 -3
+0 0 0 1
+1
+2x2
+    2
+    Generic_Jamb objDat randomObjects/empty.objDat
+    Generic_Arch objDat randomObjects/TEST/Generic_Arch_Room_2x2.objDat
+0
+0

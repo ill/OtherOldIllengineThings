@@ -1,0 +1,394 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Console">
+      <UniqueIdentifier>{acb07f02-a873-4068-8d4a-5d3a0f89ce7a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FileSystem">
+      <UniqueIdentifier>{867b926f-8600-45a5-99e6-6f007ea799cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics">
+      <UniqueIdentifier>{d6921dfc-e453-4407-89dc-d7e5ebb3bc9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Input">
+      <UniqueIdentifier>{271a9f4f-94d7-4139-8223-85e166e38dfc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logging">
+      <UniqueIdentifier>{3639321d-be00-4908-a62c-0c540e5d9865}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Math">
+      <UniqueIdentifier>{5d5257c7-5303-4967-a8dd-7ba50e5a14b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Util">
+      <UniqueIdentifier>{3cd9b70c-bfd4-4e91-ab04-b4f9dcab410e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FileSystem\PhysFS">
+      <UniqueIdentifier>{9d0e6a60-deb9-4090-b65c-100f13e350e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FileSystem\Stdio">
+      <UniqueIdentifier>{d40c65df-acf2-4101-9eb5-6f2500e76fa5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics\Objects">
+      <UniqueIdentifier>{85c6ab63-a138-408c-9350-6d4e00a2fba9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics\Objects\Camera">
+      <UniqueIdentifier>{75703300-24de-45aa-b09f-680649910420}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics\Objects\Material">
+      <UniqueIdentifier>{bf7a4b3d-1641-4647-b859-916dad29d5c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics\Objects\Model">
+      <UniqueIdentifier>{34208228-aae9-413f-b7bc-c01a682efe40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics\API">
+      <UniqueIdentifier>{609be9f8-3d68-4255-b8a2-dc962fe534ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Input\Listeners">
+      <UniqueIdentifier>{0adeb8c9-9a3a-40a7-b16e-dd7a21eea050}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Math\Iterators">
+      <UniqueIdentifier>{9d03de15-f20a-4f89-b857-f3576ea02359}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics\API\glCommon">
+      <UniqueIdentifier>{f2433ac3-41d2-46e7-b201-e300e8e6a024}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Console\CommandManager.h">
+      <Filter>Console</Filter>
+    </ClInclude>
+    <ClInclude Include="Console\DeveloperConsole.h">
+      <Filter>Console</Filter>
+    </ClInclude>
+    <ClInclude Include="Console\VariableManager.h">
+      <Filter>Console</Filter>
+    </ClInclude>
+    <ClInclude Include="FileSystem\File.h">
+      <Filter>FileSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="FileSystem\FileSystem.h">
+      <Filter>FileSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="FileSystem\Physfs\PhysFsFile.h">
+      <Filter>FileSystem\PhysFS</Filter>
+    </ClInclude>
+    <ClInclude Include="FileSystem\Physfs\PhysFsFileSystem.h">
+      <Filter>FileSystem\PhysFS</Filter>
+    </ClInclude>
+    <ClInclude Include="FileSystem\Stdio\StdioFile.h">
+      <Filter>FileSystem\Stdio</Filter>
+    </ClInclude>
+    <ClInclude Include="FileSystem\Stdio\StdioFileSystem.h">
+      <Filter>FileSystem\Stdio</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\graphicsLogging.h">
+      <Filter>Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Window.h">
+      <Filter>Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\BitmapFont.h">
+      <Filter>Graphics\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Effect.h">
+      <Filter>Graphics\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Light.h">
+      <Filter>Graphics\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\API\GraphicsBackend.h">
+      <Filter>Graphics\API</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Camera\Camera.h">
+      <Filter>Graphics\Objects\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Camera\CameraTransform.h">
+      <Filter>Graphics\Objects\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Material\Material.h">
+      <Filter>Graphics\Objects\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Material\Shader.h">
+      <Filter>Graphics\Objects\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Material\ShaderProgram.h">
+      <Filter>Graphics\Objects\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Material\Texture.h">
+      <Filter>Graphics\Objects\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Model\AnimSet.h">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Model\LastFrameInfo.h">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Model\Mesh.h">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Model\ModelAnimationController.h">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Model\Skeleton.h">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\Objects\Model\SkeletonAnimation.h">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\InputBinding.h">
+      <Filter>Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\InputContext.h">
+      <Filter>Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\InputContextStack.h">
+      <Filter>Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\inputEnum.h">
+      <Filter>Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\InputManager.h">
+      <Filter>Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\ListenerBase.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\RangeListener.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\RangeSetListener.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\StateListener.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\StatePressToggleListener.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\StateReleaseToggleListener.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\StateSetListener.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\ValueListener.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Listeners\ValueSetListener.h">
+      <Filter>Input\Listeners</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\LogDestination.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\Logger.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\logging.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\SerialLogger.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\StdioLogger.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Box.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Frustum.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\geomUtil.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\GridVolume3D.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Line.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Line2.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\LineIterator.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\MeshData.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\MeshEdgeList.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Plane.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\RandomBuckets.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Ray.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\SceneNode.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Sphere.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Transform.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Iterators\BoxIterator.h">
+      <Filter>Math\Iterators</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Iterators\BoxOmitIterator.h">
+      <Filter>Math\Iterators</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Iterators\ConvexMeshIterator.h">
+      <Filter>Math\Iterators</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Iterators\ConvexMeshIteratorDebug.h">
+      <Filter>Math\Iterators</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Iterators\MultiConvexMeshIterator.h">
+      <Filter>Math\Iterators</Filter>
+    </ClInclude>
+    <ClInclude Include="Math\Iterators\OrderedBoxIterator.h">
+      <Filter>Math\Iterators</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\Array.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\CopiedData.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\debug.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\endian.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\LruCache.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\osDef.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\Pool.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\RefCountPtr.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\ResourceBase.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\ResourceManager.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\StaticList.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\util.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\VoidType.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\API\GlCommon\GlBackend.h">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\API\GlCommon\glInclude.h">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\API\GlCommon\glLogging.h">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphics\API\GlCommon\glUtil.h">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Console\DeveloperConsole.cpp">
+      <Filter>Console</Filter>
+    </ClCompile>
+    <ClCompile Include="FileSystem\Physfs\PhysFsFile.cpp">
+      <Filter>FileSystem\PhysFS</Filter>
+    </ClCompile>
+    <ClCompile Include="FileSystem\Physfs\PhysFsFileSystem.cpp">
+      <Filter>FileSystem\PhysFS</Filter>
+    </ClCompile>
+    <ClCompile Include="FileSystem\Stdio\StdioFile.cpp">
+      <Filter>FileSystem\Stdio</Filter>
+    </ClCompile>
+    <ClCompile Include="FileSystem\Stdio\StdioFileSystem.cpp">
+      <Filter>FileSystem\Stdio</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\BitmapFont.cpp">
+      <Filter>Graphics\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Material\Material.cpp">
+      <Filter>Graphics\Objects\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Material\Shader.cpp">
+      <Filter>Graphics\Objects\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Material\ShaderProgram.cpp">
+      <Filter>Graphics\Objects\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Material\Texture.cpp">
+      <Filter>Graphics\Objects\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Model\AnimSet.cpp">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Model\Mesh.cpp">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Model\ModelAnimationController.cpp">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Model\Skeleton.cpp">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\Objects\Model\SkeletonAnimation.cpp">
+      <Filter>Graphics\Objects\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Input\InputContext.cpp">
+      <Filter>Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Input\InputContextStack.cpp">
+      <Filter>Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Input\InputManager.cpp">
+      <Filter>Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\SerialLogger.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\StdioLogger.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\util.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\API\GlCommon\GlBackend.cpp">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\API\GlCommon\glInclude.cpp">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\API\GlCommon\loadMesh.cpp">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\API\GlCommon\loadShader.cpp">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\API\GlCommon\loadShaderProgram.cpp">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics\API\GlCommon\loadTexture.cpp">
+      <Filter>Graphics\API\glCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="Math\geomUtil.cpp" />
+  </ItemGroup>
+</Project>

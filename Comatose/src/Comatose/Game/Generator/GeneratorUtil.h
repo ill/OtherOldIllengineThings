@@ -1,0 +1,6 @@
+#ifndef COMA_GENERATOR_UTIL_H_
+#define COMA_GENERATOR_UTIL_H_
+
+
+
+#endif

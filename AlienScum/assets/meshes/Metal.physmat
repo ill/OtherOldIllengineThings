@@ -1,0 +1,9 @@
+<physMat 
+    name="Metal"
+
+    impact="metal"
+    
+    dynamicFriction="0.5"
+    staticFriction="0.5"
+    restitution="0.1"
+/>

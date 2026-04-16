@@ -1,0 +1,3 @@
+diffuseMap meshes/Hangar/mchangar10.tga
+specularMap meshes/Hangar/mchangar10_s.tga
+normalMap meshes/Hangar/mchangar10_local.tga

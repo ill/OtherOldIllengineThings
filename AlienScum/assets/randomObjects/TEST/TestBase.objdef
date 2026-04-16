@@ -1,0 +1,15 @@
+<objDef name="TestBase">
+    <objDat 
+        path="randomObjects/TEST/CenterRoom.objdat" 
+    />
+        
+    <objDat
+        path="randomObjects/TEST/SmallHall.objdat" 
+        probability="0.5" 
+    />
+        
+    <objDat
+        path="randomObjects/TEST/SmallHallAngled.objdat" 
+        probability="0.5" 
+    />
+</objDef>

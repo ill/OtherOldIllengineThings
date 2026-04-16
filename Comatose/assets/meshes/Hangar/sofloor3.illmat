@@ -1,0 +1,3 @@
+diffuseMap meshes/Hangar/sofloor3_d.tga
+specularMap meshes/Hangar/sofloor3_s.tga
+normalMap meshes/Hangar/sofloor3_local.tga

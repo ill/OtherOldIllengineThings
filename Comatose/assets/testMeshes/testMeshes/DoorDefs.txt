@@ -1,0 +1,263 @@
+3
+None
+    1
+    None objDat randomObjects/TEST/Generic_NoDoor_4x4.objDat
+4x4
+    2
+    Generic_Jamb objDat randomObjects/empty.objDat
+    Generic_Arch objDat randomObjects/TEST/Generic_Arch_Room_4x4.objDat
+2x2
+    2
+    Generic_Jamb objDat randomObjects/TEST/Generic_Jamb_Room_2x2to4x4.objDat
+    Generic_Arch objDat randomObjects/TEST/Generic_Arch_Room_2x2to4x4.objDat
+    
+    
+   
+1
+2x2
+    2
+    Generic_Jamb objDat randomObjects/empty.objDat
+    Generic_Arch objDat randomObjects/TEST/Generic_Arch_Room_2x2.objDat
+        
+const std::string MIN_POS_OFF_X_TOK("minPositionOffsetX");
+const std::string MIN_POS_OFF_Y_TOK("minPositionOffsetY");
+const std::string MIN_POS_OFF_Z_TOK("minPositionOffsetZ");
+
+const std::string MIN_ROT_OFF_X_TOK("minRotationOffsetX");
+const std::string MIN_ROT_OFF_Y_TOK("minRotationOffsetY");
+const std::string MIN_ROT_OFF_Z_TOK("minRotationOffsetZ");
+
+const std::string MIN_SCALE_OFF_X_TOK("minScaleOffsetX");
+const std::string MIN_SCALE_OFF_Y_TOK("minScaleOffsetY");
+const std::string MIN_SCALE_OFF_Z_TOK("minScaleOffsetZ");
+
+const std::string MAX_POS_OFF_X_TOK("maxPositionOffsetX");
+const std::string MAX_POS_OFF_Y_TOK("maxPositionOffsetY");
+const std::string MAX_POS_OFF_Z_TOK("maxPositionOffsetZ");
+
+const std::string MAX_ROT_OFF_X_TOK("maxRotationOffsetX");
+const std::string MAX_ROT_OFF_Y_TOK("maxRotationOffsetY");
+const std::string MAX_ROT_OFF_Z_TOK("maxRotationOffsetZ");
+
+const std::string MAX_SCALE_OFF_X_TOK("maxScaleOffsetX");
+const std::string MAX_SCALE_OFF_Y_TOK("maxScaleOffsetY");
+const std::string MAX_SCALE_OFF_Z_TOK("maxScaleOffsetZ");
+
+glm::detail::tvec3<bool> minPosOffDefined(false, false, false);
+glm::detail::tvec3<bool> maxPosOffDefined(false, false, false);
+
+glm::detail::tvec3<bool> minRotOffDefined(false, false, false);
+glm::detail::tvec3<bool> maxRotOffDefined(false, false, false);
+
+glm::detail::tvec3<bool> minScaleOffDefined(false, false, false);
+glm::detail::tvec3<bool> maxScaleOffDefined(false, false, false);
+
+//min pos offset
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_POS_OFF_X_TOK.c_str(), MIN_POS_OFF_X_TOK.length(), false)) {
+    if(minPosOffDefined.x) {
+        LOG_ERROR("Object minPosOffsetX already defined.");
+        return false;
+    }
+
+    minPosOffDefined.x = true;
+    m_objects.back().m_minOffset.x = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_POS_OFF_Y_TOK.c_str(), MIN_POS_OFF_Y_TOK.length(), false)) {
+    if(minPosOffDefined.y) {
+        LOG_ERROR("Object minPosOffsetY already defined.");
+        return false;
+    }
+
+    minPosOffDefined.y = true;
+    m_objects.back().m_minOffset.y = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_POS_OFF_Z_TOK.c_str(), MIN_POS_OFF_Z_TOK.length(), false)) {
+    if(minPosOffDefined.z) {
+        LOG_ERROR("Object minPosOffsetZ already defined.");
+        return false;
+    }
+
+    minPosOffDefined.z = true;
+    m_objects.back().m_minOffset.z = fromString<glm::mediump_float>(attr->value());
+}
+
+//max pos offset
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_POS_OFF_X_TOK.c_str(), MAX_POS_OFF_X_TOK.length(), false)) {
+    if(maxPosOffDefined.x) {
+        LOG_ERROR("Object maxPosOffsetX already defined.");
+        return false;
+    }
+
+    maxPosOffDefined.x = true;
+    m_objects.back().m_maxOffset.x = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_POS_OFF_Y_TOK.c_str(), MAX_POS_OFF_Y_TOK.length(), false)) {
+    if(maxPosOffDefined.y) {
+        LOG_ERROR("Object maxPosOffsetY already defined.");
+        return false;
+    }
+
+    maxPosOffDefined.y = true;
+    m_objects.back().m_maxOffset.y = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_POS_OFF_Z_TOK.c_str(), MAX_POS_OFF_Z_TOK.length(), false)) {
+    if(maxPosOffDefined.z) {
+        LOG_ERROR("Object maxPosOffsetZ already defined.");
+        return false;
+    }
+
+    maxPosOffDefined.z = true;
+    m_objects.back().m_maxOffset.z = fromString<glm::mediump_float>(attr->value());
+}
+
+//min rot offset
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_ROT_OFF_X_TOK.c_str(), MIN_ROT_OFF_X_TOK.length(), false)) {
+    if(minRotOffDefined.x) {
+        LOG_ERROR("Object minRotOffsetX already defined.");
+        return false;
+    }
+
+    minRotOffDefined.x = true;
+    m_objects.back().m_minRotOffset.x = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_ROT_OFF_Y_TOK.c_str(), MIN_ROT_OFF_Y_TOK.length(), false)) {
+    if(minRotOffDefined.y) {
+        LOG_ERROR("Object minRotOffsetY already defined.");
+        return false;
+    }
+
+    minRotOffDefined.y = true;
+    m_objects.back().m_minRotOffset.y = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_ROT_OFF_Z_TOK.c_str(), MIN_ROT_OFF_Z_TOK.length(), false)) {
+    if(minRotOffDefined.z) {
+        LOG_ERROR("Object minRotOffsetZ already defined.");
+        return false;
+    }
+
+    minRotOffDefined.z = true;
+    m_objects.back().m_minRotOffset.z = fromString<glm::mediump_float>(attr->value());
+}
+
+//max rot offset
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_ROT_OFF_X_TOK.c_str(), MAX_ROT_OFF_X_TOK.length(), false)) {
+    if(maxRotOffDefined.x) {
+        LOG_ERROR("Object maxRotOffsetX already defined.");
+        return false;
+    }
+
+    maxRotOffDefined.x = true;
+    m_objects.back().m_maxRotOffset.x = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_ROT_OFF_Y_TOK.c_str(), MAX_ROT_OFF_Y_TOK.length(), false)) {
+    if(maxRotOffDefined.y) {
+        LOG_ERROR("Object maxRotOffsetY already defined.");
+        return false;
+    }
+
+    maxRotOffDefined.y = true;
+    m_objects.back().m_maxRotOffset.y = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_ROT_OFF_Z_TOK.c_str(), MAX_ROT_OFF_Z_TOK.length(), false)) {
+    if(maxRotOffDefined.z) {
+        LOG_ERROR("Object maxRotOffsetZ already defined.");
+        return false;
+    }
+
+    maxRotOffDefined.z = true;
+    m_objects.back().m_maxRotOffset.z = fromString<glm::mediump_float>(attr->value());
+}
+
+//min scale offset
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_SCALE_OFF_X_TOK.c_str(), MIN_SCALE_OFF_X_TOK.length(), false)) {
+    if(minScaleOffDefined.x) {
+        LOG_ERROR("Object minScaleOffsetX already defined.");
+        return false;
+    }
+
+    minScaleOffDefined.x = true;
+    m_objects.back().m_minScaleOffset.x = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_SCALE_OFF_Y_TOK.c_str(), MIN_SCALE_OFF_Y_TOK.length(), false)) {
+    if(minScaleOffDefined.y) {
+        LOG_ERROR("Object minRotOffsetY already defined.");
+        return false;
+    }
+
+    minScaleOffDefined.y = true;
+    m_objects.back().m_minScaleOffset.y = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MIN_SCALE_OFF_Z_TOK.c_str(), MIN_SCALE_OFF_Z_TOK.length(), false)) {
+    if(minScaleOffDefined.z) {
+        LOG_ERROR("Object minRotOffsetZ already defined.");
+        return false;
+    }
+
+    minScaleOffDefined.z = true;
+    m_objects.back().m_minScaleOffset.z = fromString<glm::mediump_float>(attr->value());
+}
+
+//max scale offset
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_SCALE_OFF_X_TOK.c_str(), MAX_SCALE_OFF_X_TOK.length(), false)) {
+    if(maxScaleOffDefined.x) {
+        LOG_ERROR("Object maxRotOffsetX already defined.");
+        return false;
+    }
+
+    maxScaleOffDefined.x = true;
+    m_objects.back().m_maxScaleOffset.x = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_SCALE_OFF_Y_TOK.c_str(), MAX_SCALE_OFF_Y_TOK.length(), false)) {
+    if(maxScaleOffDefined.y) {
+        LOG_ERROR("Object maxRotOffsetY already defined.");
+        return false;
+    }
+
+    maxScaleOffDefined.y = true;
+    m_objects.back().m_maxScaleOffset.y = fromString<glm::mediump_float>(attr->value());
+}
+else if(rapidxml::internal::compare(attr->name(), attr->name_size(), MAX_SCALE_OFF_Z_TOK.c_str(), MAX_SCALE_OFF_Z_TOK.length(), false)) {
+    if(maxScaleOffDefined.z) {
+        LOG_ERROR("Object maxRotOffsetZ already defined.");
+        return false;
+    }
+
+    maxScaleOffDefined.z = true;
+    m_objects.back().m_maxScaleOffset.z = fromString<glm::mediump_float>(attr->value());
+}
+    
+    
+
+import bpy
+
+myPropertyData = """
+None
+    randomObjects/TEST/Generic_NoDoor_4x4.objDat
+4x4
+    Generic_Jamb randomObjects/empty.objDat
+    Generic_Arch randomObjects/TEST/Generic_Arch_4x4.objDat
+2x2
+    Generic_Jamb randomObjects/TEST/Generic_Jamb_Room_2x2to4x4.objDat
+    Generic_Arch randomObjects/TEST/Generic_Arch_Room_2x2to4x4.objDat
+"""
+
+for ob in bpy.data.objects:
+    if ob.type == 'MESH':
+        ob["myProperty"] = myPropertyData
+        
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_CenterRoom.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_CenterRoom.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Column_0.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Column_0.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Column_0_Broken.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Column_0_Broken.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Column_1.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Column_1.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Column_1_Broken.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Column_1_Broken.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_Arch_2x2.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_Arch_2x2.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_Arch_2x2to4x4_Room.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_Arch_2x2to4x4_Room.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_Arch_4x4.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_Arch_4x4.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_Arch_Room_2x2.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_Arch_Room_2x2.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_Arch_Room_4x4.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_Arch_Room_4x4.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_Jamb_2x2.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_Jamb_2x2.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_Jamb_4x4.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_Jamb_4x4.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_Jamb_Room_2x2to4x4.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_Jamb_Room_2x2to4x4.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_Generic_NoDoor_4x4.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_Generic_NoDoor_4x4.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_SmallHall.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_SmallHall.illmesh
+illMesh.exe -anset x.anset E:\Code\Comatose\assets\testMeshes\testMeshes\TEST_SmallHallAngled.dae -mesh -merge E:\Code\Comatose\assets\testMeshes\TEST_SmallHallAngled.illmesh

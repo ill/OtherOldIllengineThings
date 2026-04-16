@@ -1,0 +1,11 @@
+<objdef name="Column">
+    
+    <objdef
+        path="randomObjects/TEST/Column_0.objdef"
+    />
+    
+    <objdef
+        path="randomObjects/TEST/Column_1.objdef"
+    />
+
+</objdef>

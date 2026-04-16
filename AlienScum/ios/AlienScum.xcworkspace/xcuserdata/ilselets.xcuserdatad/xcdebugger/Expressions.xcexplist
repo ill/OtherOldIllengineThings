@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VariablesViewState
+   version = "1.0">
+   <ContextStates>
+      <ContextState
+         contextName = "illIOs::IOsWindow::pollEvents():IOsWindow.mm">
+         <PersistentStrings>
+            <PersistentString
+               value = "self.iosMotionManager.deviceMotion.attitude.rotationMatrix">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+   </ContextStates>
+</VariablesViewState>

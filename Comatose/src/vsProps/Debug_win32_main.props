@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Label="PropertySheets">
+    <Import Project="vsDebug.props" />
+    <Import Project="vsBuild.props" />
+    <Import Project="vsLibGlfw.props" />
+    <Import Project="vsLibGlfw_win32.props" />
+    <Import Project="vsLibGl.props" />
+    <Import Project="vsLibGlew.props" />
+    <Import Project="vsLibGlew_win32_debug.props" />
+    <Import Project="vsLibPhysFs.props" />
+    <Import Project="vsLibPhysFs_win32_debug.props" />
+    <Import Project="vsLibGlm.props" />
+    <Import Project="vsLibPhysX.props" />
+    <Import Project="vsLibPhysX_win32_debug.props" />
+    <Import Project="vsLibDevil.props" />
+    <Import Project="vsLibDevil_win32.props" />
+    <Import Project="vsLibRapidXml.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup />
+  <ItemDefinitionGroup />
+  <ItemGroup />
+</Project>

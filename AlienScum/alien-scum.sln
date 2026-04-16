@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.30501.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "illFramework", "illFramework\illFramework.vcxproj", "{2FE87408-54AD-448C-9E11-745197E6075B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "asGame", "asGame\asGame.vcxproj", "{92DC4AF9-A37D-45B7-A8AB-FD41D906F799}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "WinDesktop", "WinDesktop\WinDesktop.vcxproj", "{85F39A9A-4F1C-4A34-9959-7C7DF8FDCF88}"
+	ProjectSection(ProjectDependencies) = postProject
+		{2FE87408-54AD-448C-9E11-745197E6075B} = {2FE87408-54AD-448C-9E11-745197E6075B}
+		{92DC4AF9-A37D-45B7-A8AB-FD41D906F799} = {92DC4AF9-A37D-45B7-A8AB-FD41D906F799}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2FE87408-54AD-448C-9E11-745197E6075B}.Debug|Win32.ActiveCfg = Debug|Win32
+		{2FE87408-54AD-448C-9E11-745197E6075B}.Debug|Win32.Build.0 = Debug|Win32
+		{2FE87408-54AD-448C-9E11-745197E6075B}.Release|Win32.ActiveCfg = Release|Win32
+		{2FE87408-54AD-448C-9E11-745197E6075B}.Release|Win32.Build.0 = Release|Win32
+		{92DC4AF9-A37D-45B7-A8AB-FD41D906F799}.Debug|Win32.ActiveCfg = Debug|Win32
+		{92DC4AF9-A37D-45B7-A8AB-FD41D906F799}.Debug|Win32.Build.0 = Debug|Win32
+		{92DC4AF9-A37D-45B7-A8AB-FD41D906F799}.Release|Win32.ActiveCfg = Release|Win32
+		{92DC4AF9-A37D-45B7-A8AB-FD41D906F799}.Release|Win32.Build.0 = Release|Win32
+		{85F39A9A-4F1C-4A34-9959-7C7DF8FDCF88}.Debug|Win32.ActiveCfg = Debug|Win32
+		{85F39A9A-4F1C-4A34-9959-7C7DF8FDCF88}.Debug|Win32.Build.0 = Debug|Win32
+		{85F39A9A-4F1C-4A34-9959-7C7DF8FDCF88}.Release|Win32.ActiveCfg = Release|Win32
+		{85F39A9A-4F1C-4A34-9959-7C7DF8FDCF88}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

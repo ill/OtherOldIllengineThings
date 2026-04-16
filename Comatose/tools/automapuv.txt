@@ -1,0 +1,243 @@
+#    _____            ______  ____        ____             ______  ____      
+#   /\  __`\  /'\_/`\/\  _  \/\  _`\     /\  _`\   /'\_/`\/\  _  \/\  _`\    
+#   \ \ \/\ \/\      \ \ \L\ \ \ \L\ \   \ \ \L\_\/\      \ \ \L\ \ \ \/\ \  
+#    \ \ \ \ \ \ \__\ \ \  __ \ \ ,  /    \ \  _\L\ \ \__\ \ \  __ \ \ \ \ \ 
+#     \ \ \_\ \ \ \_/\ \ \ \/\ \ \ \\ \    \ \ \L\ \ \ \_/\ \ \ \/\ \ \ \_\ \
+#      \ \_____\ \_\\ \_\ \_\ \_\ \_\ \_\   \ \____/\ \_\\ \_\ \_\ \_\ \____/
+#       \/_____/\/_/ \/_/\/_/\/_/\/_/\/ /    \/___/  \/_/ \/_/\/_/\/_/\/___/ 
+#                                       PRESENTS
+#                                      AUTOMAPUV
+#a UV'er useful for map makers this automatically UV's boxes/brushes/planes/ in the same style as quark,deled,radiant
+#I hope this will help game devlopers and mappers
+#it should run out of the box but use the overrides for tweaking
+#This script is works even if transforms are done in edit mode or object mode
+#APPLY SCRIPT AFTER ALL THE MODELLING/COMPLEX UV`ING/SCALING IS DONE
+#ALT-P to run
+#please give critics as i hope to devlop this further
+
+
+overrideX=1
+overrideY=1
+overrideZ=1
+
+import Blender
+import math
+from Blender import NMesh, Material, Window
+
+editmode = Window.EditMode()    # are we in edit mode?  If so ...
+if editmode: Window.EditMode(0) # leave edit mode before getting the mesh
+
+FactorX=1
+FactorY=1
+
+object = Blender.Object.GetSelected()[0]
+me=object.getData()
+for f in me.faces:               # loop the list of faces
+
+#The uv calculation depends which way the face is facing so we have to use normals to find out
+#we are only interested in the axsis so we do ^2 then sqrt so the normals is always postive   
+  normalZ=math.sqrt(f.no[2]*f.no[2])
+  normalY=math.sqrt(f.no[1]*f.no[1])
+  normalX=math.sqrt(f.no[0]*f.no[0])
+
+######################################################
+#ok here we see if the faces are mainly facing up/down 
+  if normalZ>normalY and normalZ>normalX:
+   print "cycle"
+   
+   #seems the vertex ordering depends on the normals so we have to add extra checks
+   xdist1=0
+   xdist2=0
+   
+   if(f.no[2]>0):
+      #length of top edge
+      xdist1=(f.v[0].co.x*object.SizeX*overrideX)-(f.v[1].co.x*object.SizeX*overrideX)
+      xdist1=math.sqrt(xdist1*xdist1)
+      #print xdist1
+      #length of lower edge
+      xdist2=(f.v[2].co.x*object.SizeX*overrideX)-(f.v[3].co.x*object.SizeX*overrideX)
+      xdist2=math.sqrt(xdist2*xdist2)
+      #print xdist2
+      
+   if(f.no[2]<0):
+      #length of top edge
+      xdist1=(f.v[0].co.x*object.SizeX*overrideX)-(f.v[2].co.x*object.SizeX*overrideX)
+      xdist1=math.sqrt(xdist1*xdist1)
+      #print xdist1
+      #length of lower edge
+      xdist2=(f.v[1].co.x*object.SizeX*overrideX)-(f.v[3].co.x*object.SizeX*overrideX)
+      xdist2=math.sqrt(xdist2*xdist2)
+      #print xdist2
+   
+   
+   
+   #seems the vertex ordering depends on the normals so we have to add extra checks
+   ydist1=0
+   ydist2=0
+   
+   if(f.no[2]>0):
+      print "above"
+      #length of top edge
+      ydist1=(f.v[0].co.y*object.SizeY*overrideY)-(f.v[2].co.y*object.SizeY*overrideY)
+      ydist1=math.sqrt(ydist1*ydist1)
+      #print ydist1
+      #length of lower edge
+      ydist2=(f.v[1].co.y*object.SizeY*overrideY)-(f.v[3].co.y*object.SizeY*overrideY)
+      ydist2=math.sqrt(ydist2*ydist2)
+      #print ydist2
+      
+   if(f.no[2]<0):
+      print "below"
+      #length of top edge
+      ydist1=(f.v[0].co.y*object.SizeY*overrideY)-(f.v[1].co.y*object.SizeY*overrideY)
+      ydist1=math.sqrt(ydist1*ydist1)
+      print ydist1
+      #length of lower edge
+      ydist2=(f.v[2].co.y*object.SizeY*overrideY)-(f.v[3].co.y*object.SizeY*overrideY)
+      ydist2=math.sqrt(ydist2*ydist2)
+      print ydist2
+   
+
+   
+   if(f.no[2]<0):
+      f.uv = [(f.uv[0][0]*xdist1,f.uv[0][1]*ydist1),(f.uv[1][0]*xdist1,f.uv[1][1]*ydist1),(f.uv[2][0]*xdist2,f.uv[2][1]*ydist2),(f.uv[3][0]*xdist2,f.uv[3][1]*ydist2)]   
+   
+   if(f.no[2]>0):
+      f.uv = [(f.uv[0][0]*ydist2,f.uv[0][1]*xdist2),(f.uv[1][0]*ydist2,f.uv[1][1]*xdist2),(f.uv[2][0]*ydist1,f.uv[2][1]*xdist1),(f.uv[3][0]*ydist1,f.uv[3][1]*xdist1)]   
+###############################################
+
+######################################################
+#ok here we see if the faces are mainly facing up*down 
+  if normalY>normalZ and normalY>normalX:
+   print "cycle"
+   
+   #seems the vertex ordering depends on the normals so we have to add extra checks
+   xdist1=0
+   xdist2=0
+   
+   if(f.no[1]>0):
+      #length of top edge
+      xdist1=(f.v[0].co.x*object.SizeX*overrideX)-(f.v[2].co.x*object.SizeX*overrideX)
+      xdist1=math.sqrt(xdist1*xdist1)
+      print xdist1
+      #length of lower edge
+      xdist2=(f.v[1].co.x*object.SizeX*overrideX)-(f.v[3].co.x*object.SizeX*overrideX)
+      xdist2=math.sqrt(xdist2*xdist2)
+      print xdist2
+      
+   if(f.no[1]<0):
+      #length of top edge
+      xdist1=(f.v[0].co.x*object.SizeX*overrideX)-(f.v[2].co.x*object.SizeX*overrideX)
+      xdist1=math.sqrt(xdist1*xdist1)
+      print xdist1
+      #length of lower edge
+      xdist2=(f.v[1].co.x*object.SizeX*overrideX)-(f.v[3].co.x*object.SizeX*overrideX)
+      xdist2=math.sqrt(xdist2*xdist2)
+      print xdist2
+   
+   
+   
+   #seems the vertex ordering depends on the normals so we have to add extra checks
+   zdist1=0
+   zdist2=0
+   
+   if(f.no[1]>0):
+      print "above"
+      #length of top edge
+      zdist1=(f.v[0].co.z*object.SizeZ*overrideZ)-(f.v[2].co.z*object.SizeZ*overrideZ)
+      zdist1=math.sqrt(zdist1*zdist1)
+      print zdist1
+      #length of lower edge
+      zdist2=(f.v[1].co.z*object.SizeZ*overrideZ)-(f.v[3].co.z*object.SizeZ*overrideZ)
+      zdist2=math.sqrt(zdist2*zdist2)
+      print zdist2
+      
+   if(f.no[1]<0):
+      print "below"
+      #length of top edge
+      zdist1=(f.v[0].co.z*object.SizeZ*overrideZ)-(f.v[1].co.z*object.SizeZ*overrideZ)
+      zdist1=math.sqrt(zdist1*zdist1)
+      print zdist1
+      #length of lower edge
+      zdist2=(f.v[2].co.z*object.SizeZ*overrideZ)-(f.v[3].co.z*object.SizeZ*overrideZ)
+      zdist2=math.sqrt(zdist2*zdist2)
+      print zdist2
+   
+
+   
+   if(f.no[1]<0):
+      f.uv = [(f.uv[0][0]*xdist1,f.uv[0][1]*zdist1),(f.uv[1][0]*xdist1,f.uv[1][1]*zdist1),(f.uv[2][0]*xdist2,f.uv[2][1]*zdist2),(f.uv[3][0]*xdist2,f.uv[3][1]*zdist2)]   
+   
+   if(f.no[1]>0):
+      f.uv = [(f.uv[0][0]*xdist2,f.uv[0][1]*zdist2),(f.uv[1][0]*xdist2,f.uv[1][1]*zdist2),(f.uv[2][0]*xdist1,f.uv[2][1]*zdist1),(f.uv[3][0]*xdist1,f.uv[3][1]*zdist1)]
+
+######################################################
+#ok here we see if the faces are mainly facing up*down 
+  if normalX>normalZ and normalX>normalY:
+   print "cycle"
+   
+   #seems the vertex ordering depends on the normals so we have to add extra checks
+   ydist1=0
+   ydist2=0
+   
+   if(f.no[0]>0):
+      #length of top edge
+      ydist1=(f.v[0].co.y*object.SizeY*overrideY)-(f.v[2].co.y*object.SizeY*overrideY)
+      ydist1=math.sqrt(ydist1*ydist1)
+      print ydist1
+      #length of lower edge
+      ydist2=(f.v[1].co.y*object.SizeY*overrideY)-(f.v[3].co.y*object.SizeY*overrideY)
+      ydist2=math.sqrt(ydist2*ydist2)
+      print ydist2
+      
+   if(f.no[0]<0):
+      #length of top edge
+      ydist1=(f.v[0].co.y*object.SizeY*overrideY)-(f.v[2].co.y*object.SizeY*overrideY)
+      ydist1=math.sqrt(ydist1*ydist1)
+      print ydist1
+      #length of lower edge
+      ydist2=(f.v[1].co.y*object.SizeY*overrideY)-(f.v[3].co.y*object.SizeY*overrideY)
+      ydist2=math.sqrt(ydist2*ydist2)
+      print ydist2
+   
+   
+   
+   #seems the vertex ordering depends on the normals so we have to add extra checks
+   zdist1=0
+   zdist2=0
+   
+   if(f.no[0]>0):
+      print "above"
+      #length of top edge
+      zdist1=(f.v[0].co.z*object.SizeZ*overrideZ)-(f.v[2].co.z*object.SizeZ*overrideZ)
+      zdist1=math.sqrt(zdist1*zdist1)
+      print zdist1
+      #length of lower edge
+      zdist2=(f.v[1].co.z*object.SizeZ*overrideZ)-(f.v[3].co.z*object.SizeZ*overrideZ)
+      zdist2=math.sqrt(zdist2*zdist2)
+      print zdist2
+      
+   if(f.no[0]<0):
+      print "below"
+      #length of top edge
+      zdist1=(f.v[0].co.z*object.SizeZ*overrideZ)-(f.v[1].co.z*object.SizeZ*overrideZ)
+      zdist1=math.sqrt(zdist1*zdist1)
+      print zdist1
+      #length of lower edge
+      zdist2=(f.v[2].co.z*object.SizeZ*overrideZ)-(f.v[3].co.z*object.SizeZ*overrideZ)
+      zdist2=math.sqrt(zdist2*zdist2)
+      print zdist2
+   
+
+   
+   if(f.no[1]<0):
+      f.uv = [(f.uv[0][0]*ydist1,f.uv[0][1]*zdist1),(f.uv[1][0]*ydist1,f.uv[1][1]*zdist1),(f.uv[2][0]*ydist2,f.uv[2][1]*zdist2),(f.uv[3][0]*ydist2,f.uv[3][1]*zdist2)]   
+   
+   if(f.no[1]>0):
+      f.uv = [(f.uv[0][0]*ydist2,f.uv[0][1]*zdist2),(f.uv[1][0]*ydist2,f.uv[1][1]*zdist2),(f.uv[2][0]*ydist1,f.uv[2][1]*zdist1),(f.uv[3][0]*ydist1,f.uv[3][1]*zdist1)]
+################################################   
+  #f.uv = [(f.uv[0][0]*object.SizeY*overrideY*Factory,f.uv[0][1]*object.SizeZ*overrideZ*FactorY),(f.uv[1][0]*object.SizeY*overrideY*Factory,f.uv[1][1]*object.SizeZ*overrideZ*FactorY),(f.uv[2][0]*object.SizeY*overrideY*Factory,f.uv[2][1]*object.SizeZ*overrideZ*FactorY),(f.uv[3][0]*object.SizeY*overrideY*Factory,f.uv[3][1]*object.SizeZ*overrideZ*FactorY)]
+  
+me.update()                      # update the real mesh in Blender
+
+if editmode: Window.EditMode(1)  # optional, just being nice

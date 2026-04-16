@@ -1,0 +1,3 @@
+diffuseMap meshes/Hangar/sflgrate2a_d.tga
+specularMap meshes/Hangar/sflgrate2_s.tga
+normalMap meshes/Hangar/sflgrate2_local.tga

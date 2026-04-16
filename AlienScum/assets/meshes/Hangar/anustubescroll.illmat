@@ -1,0 +1,3 @@
+diffuseMap meshes/Hangar/anustubescroll.tga
+specularMap meshes/Hangar/anustubescroll_s.tga
+normalMap meshes/Hangar/anustubescroll_local.tga

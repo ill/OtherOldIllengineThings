@@ -1,0 +1,3 @@
+diffuseMap meshes/Hangar/mcityc27b.tga
+specularMap meshes/Hangar/mcityc27b_s.tga
+normalMap meshes/Hangar/mcityc27b_local.tga

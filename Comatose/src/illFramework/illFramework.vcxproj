@@ -1,0 +1,291 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Console\CommandManager.h" />
+    <ClInclude Include="Console\DeveloperConsole.h" />
+    <ClInclude Include="Console\VariableManager.h" />
+    <ClInclude Include="FileSystem\File.h" />
+    <ClInclude Include="FileSystem\FileSystem.h" />
+    <ClInclude Include="FileSystem\Physfs\PhysFsFile.h" />
+    <ClInclude Include="FileSystem\Physfs\PhysFsFileSystem.h" />
+    <ClInclude Include="FileSystem\Stdio\StdioFile.h" />
+    <ClInclude Include="FileSystem\Stdio\StdioFileSystem.h" />
+    <ClInclude Include="Graphics\API\GlCommon\GlBackend.h" />
+    <ClInclude Include="Graphics\API\GlCommon\glInclude.h" />
+    <ClInclude Include="Graphics\API\GlCommon\glLogging.h" />
+    <ClInclude Include="Graphics\API\GlCommon\glUtil.h" />
+    <ClInclude Include="Graphics\API\GraphicsBackend.h" />
+    <ClInclude Include="Graphics\GlfwWindow.h" />
+    <ClInclude Include="Graphics\graphicsLogging.h" />
+    <ClInclude Include="Graphics\Objects\BitmapFont.h" />
+    <ClInclude Include="Graphics\Objects\Camera\Camera.h" />
+    <ClInclude Include="Graphics\Objects\Camera\CameraTransform.h" />
+    <ClInclude Include="Graphics\Objects\Effect.h" />
+    <ClInclude Include="Graphics\Objects\Light.h" />
+    <ClInclude Include="Graphics\Objects\Material\Material.h" />
+    <ClInclude Include="Graphics\Objects\Material\Shader.h" />
+    <ClInclude Include="Graphics\Objects\Material\ShaderProgram.h" />
+    <ClInclude Include="Graphics\Objects\Material\Texture.h" />
+    <ClInclude Include="Graphics\Objects\Model\AnimSet.h" />
+    <ClInclude Include="Graphics\Objects\Model\LastFrameInfo.h" />
+    <ClInclude Include="Graphics\Objects\Model\Mesh.h" />
+    <ClInclude Include="Graphics\Objects\Model\ModelAnimationController.h" />
+    <ClInclude Include="Graphics\Objects\Model\Skeleton.h" />
+    <ClInclude Include="Graphics\Objects\Model\SkeletonAnimation.h" />
+    <ClInclude Include="Graphics\Renderer\Backend\Gl3_3\RendererBackendGl3_3.h" />
+    <ClInclude Include="Graphics\Renderer\Backend\RendererBackend.h" />
+    <ClInclude Include="Graphics\Renderer\Frontend\GraphicsNode.h" />
+    <ClInclude Include="Graphics\Renderer\Frontend\GraphicsScene.h" />
+    <ClInclude Include="Graphics\Renderer\Frontend\LightNode.h" />
+    <ClInclude Include="Graphics\Renderer\Frontend\RenderQueues.h" />
+    <ClInclude Include="Graphics\Renderer\Frontend\StaticMeshNode.h" />
+    <ClInclude Include="Input\InputBinding.h" />
+    <ClInclude Include="Input\InputContext.h" />
+    <ClInclude Include="Input\InputContextStack.h" />
+    <ClInclude Include="Input\inputEnum.h" />
+    <ClInclude Include="Input\InputManager.h" />
+    <ClInclude Include="Input\Listeners\ListenerBase.h" />
+    <ClInclude Include="Input\Listeners\RangeListener.h" />
+    <ClInclude Include="Input\Listeners\RangeSetListener.h" />
+    <ClInclude Include="Input\Listeners\StateListener.h" />
+    <ClInclude Include="Input\Listeners\StatePressToggleListener.h" />
+    <ClInclude Include="Input\Listeners\StateReleaseToggleListener.h" />
+    <ClInclude Include="Input\Listeners\StateSetListener.h" />
+    <ClInclude Include="Input\Listeners\ValueListener.h" />
+    <ClInclude Include="Input\Listeners\ValueSetListener.h" />
+    <ClInclude Include="Logging\LogDestination.h" />
+    <ClInclude Include="Logging\Logger.h" />
+    <ClInclude Include="Logging\logging.h" />
+    <ClInclude Include="Logging\SerialLogger.h" />
+    <ClInclude Include="Logging\StdioLogger.h" />
+    <ClInclude Include="Math\Box.h" />
+    <ClInclude Include="Math\Frustum.h" />
+    <ClInclude Include="Math\geomUtil.h" />
+    <ClInclude Include="Math\GridVolume3D.h" />
+    <ClInclude Include="Math\Iterators\BoxIterator.h" />
+    <ClInclude Include="Math\Iterators\BoxOmitIterator.h" />
+    <ClInclude Include="Math\Iterators\ConvexMeshIterator.h" />
+    <ClInclude Include="Math\Iterators\ConvexMeshIteratorDebug.h" />
+    <ClInclude Include="Math\Iterators\MultiConvexMeshIterator.h" />
+    <ClInclude Include="Math\Iterators\OrderedBoxIterator.h" />
+    <ClInclude Include="Math\Line.h" />
+    <ClInclude Include="Math\Line2.h" />
+    <ClInclude Include="Math\LineIterator.h" />
+    <ClInclude Include="Math\MeshData.h" />
+    <ClInclude Include="Math\MeshEdgeList.h" />
+    <ClInclude Include="Math\Plane.h" />
+    <ClInclude Include="Math\Ray.h" />
+    <ClInclude Include="Math\SceneNode.h" />
+    <ClInclude Include="Math\Sphere.h" />
+    <ClInclude Include="Math\Transform.h" />
+    <ClInclude Include="PhysX\Geometry\PhysicsConvexMesh.h" />
+    <ClInclude Include="PhysX\Geometry\PhysicsGeometry.h" />
+    <ClInclude Include="PhysX\Geometry\PhysicsMaterial.h" />
+    <ClInclude Include="PhysX\Geometry\PhysicsTriangleMesh.h" />
+    <ClInclude Include="PhysX\PhysXApi.h" />
+    <ClInclude Include="PhysX\PhysXDebugRenderMesh.h" />
+    <ClInclude Include="PhysX\PhysXErrorCallback.h" />
+    <ClInclude Include="PhysX\PhysXFileInputStream.h" />
+    <ClInclude Include="PhysX\PhysXFileOutputStream.h" />
+    <ClInclude Include="PhysX\physXUtil.h" />
+    <ClInclude Include="Tests\tests.h" />
+    <ClInclude Include="Util\Array.h" />
+    <ClInclude Include="Util\CopiedData.h" />
+    <ClInclude Include="Util\debug.h" />
+    <ClInclude Include="Util\endian.h" />
+    <ClInclude Include="Util\LruCache.h" />
+    <ClInclude Include="Util\VoidType.h" />
+    <ClInclude Include="Util\osDef.h" />
+    <ClInclude Include="Util\Pool.h" />
+    <ClInclude Include="Math\RandomBuckets.h" />
+    <ClInclude Include="Util\RefCountPtr.h" />
+    <ClInclude Include="Util\ResourceBase.h" />
+    <ClInclude Include="Util\ResourceManager.h" />
+    <ClInclude Include="Util\StaticList.h" />
+    <ClInclude Include="Util\util.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Console\DeveloperConsole.cpp" />
+    <ClCompile Include="FileSystem\Physfs\PhysFsFile.cpp" />
+    <ClCompile Include="FileSystem\Physfs\PhysFsFileSystem.cpp" />
+    <ClCompile Include="FileSystem\Stdio\StdioFile.cpp" />
+    <ClCompile Include="FileSystem\Stdio\StdioFileSystem.cpp" />
+    <ClCompile Include="Graphics\API\GlCommon\GlBackend.cpp" />
+    <ClCompile Include="Graphics\API\GlCommon\glInclude.cpp" />
+    <ClCompile Include="Graphics\API\GlCommon\loadMesh.cpp" />
+    <ClCompile Include="Graphics\API\GlCommon\loadShader.cpp" />
+    <ClCompile Include="Graphics\API\GlCommon\loadShaderProgram.cpp" />
+    <ClCompile Include="Graphics\API\GlCommon\loadTexture.cpp" />
+    <ClCompile Include="Graphics\GlfwWindow.cpp" />
+    <ClCompile Include="Graphics\Objects\BitmapFont.cpp" />
+    <ClCompile Include="Graphics\Objects\Material\Material.cpp" />
+    <ClCompile Include="Graphics\Objects\Material\Shader.cpp" />
+    <ClCompile Include="Graphics\Objects\Material\ShaderProgram.cpp" />
+    <ClCompile Include="Graphics\Objects\Material\Texture.cpp" />
+    <ClCompile Include="Graphics\Objects\Model\AnimSet.cpp" />
+    <ClCompile Include="Graphics\Objects\Model\Mesh.cpp" />
+    <ClCompile Include="Graphics\Objects\Model\ModelAnimationController.cpp" />
+    <ClCompile Include="Graphics\Objects\Model\Skeleton.cpp" />
+    <ClCompile Include="Graphics\Objects\Model\SkeletonAnimation.cpp" />
+    <ClCompile Include="Graphics\Renderer\Backend\Gl3_3\RendererBackendGl3_3.cpp" />
+    <ClCompile Include="Graphics\Renderer\Frontend\GraphicsNode.cpp" />
+    <ClCompile Include="Graphics\Renderer\Frontend\GraphicsScene.cpp" />
+    <ClCompile Include="Graphics\Renderer\Frontend\LightNode.cpp" />
+    <ClCompile Include="Graphics\Renderer\Frontend\StaticMeshNode.cpp" />
+    <ClCompile Include="Input\InputContext.cpp" />
+    <ClCompile Include="Input\InputContextStack.cpp" />
+    <ClCompile Include="Input\InputManager.cpp" />
+    <ClCompile Include="Logging\SerialLogger.cpp" />
+    <ClCompile Include="Logging\StdioLogger.cpp" />
+    <ClCompile Include="PhysX\Geometry\PhysicsConvexMesh.cpp" />
+    <ClCompile Include="PhysX\Geometry\PhysicsGeometry.cpp" />
+    <ClCompile Include="PhysX\Geometry\PhysicsMaterial.cpp" />
+    <ClCompile Include="PhysX\Geometry\PhysicsTriangleMesh.cpp" />
+    <ClCompile Include="PhysX\PhysXApi.cpp" />
+    <ClCompile Include="PhysX\PhysXDebugRenderMesh.cpp" />
+    <ClCompile Include="PhysX\PhysXErrorCallback.cpp" />
+    <ClCompile Include="PhysX\PhysXFileInputStream.cpp" />
+    <ClCompile Include="PhysX\PhysXFileOutputStream.cpp" />
+    <ClCompile Include="Tests\testEndian.cpp" />
+    <ClCompile Include="Tests\testGeomUtil.cpp" />
+    <ClCompile Include="Tests\testLruCache.cpp" />
+    <ClCompile Include="Tests\testPool.cpp" />
+    <ClCompile Include="Tests\testRefCountPtr.cpp" />
+    <ClCompile Include="Tests\testSortDimensions.cpp" />
+    <ClCompile Include="Util\util.cpp" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{B8651981-5FE5-4FD5-8568-D532134126EA}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>illFramework</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v110</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v110</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v110</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v110</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\vsProps\Debug_win32_main.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\vsProps\Debug_x64_main.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\vsProps\Release_win32_main.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\vsProps\Release_x64_main.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,3 @@
+diffuseMap meshes/Hangar/bluetex3kdif.tga
+specularMap meshes/Hangar/bluetex3kspec.tga
+normalMap meshes/Hangar/bluetex3k_local.tga

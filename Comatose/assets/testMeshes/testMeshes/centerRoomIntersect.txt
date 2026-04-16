@@ -1,0 +1,25 @@
+ConvexMeshes 1
+ConvexData
+	numVerts 12
+	5.0 0.0 -5.0
+	5.0 0.0 5.0
+	-5.0 0.0 5.0
+	-5.0 0.0 -5.0
+	2.0 8.0 -2.0
+	2.0 8.0 2.0
+	-2.0 8.0 2.0
+	-2.0 8.0 -2.0
+	5.0 4.0 -5.0
+	5.0 4.0 5.0
+	-5.0 4.0 5.0
+	-5.0 4.0 -5.0
+Meshes 0
+ConvexHull
+	position 0 0 -0
+	rotation 4.47035e-08 0 -0 1
+	scale 1 1 1
+	dataIndex 0
+	parent randomObjects/TEST/CenterRoom`illphys
+	groups 2
+	pi_room
+	pc_room

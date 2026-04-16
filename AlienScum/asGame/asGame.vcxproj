@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{92DC4AF9-A37D-45B7-A8AB-FD41D906F799}</ProjectGuid>
+    <RootNamespace>asGame</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <IncludePath>;
+      ;$(SolutionDir)\dependencies\glm-0.9.4.6;
+      ;$(SolutionDir)\dependencies\physfs\include;
+      ;$(SolutionDir)\dependencies\glew-1.10.0\include;
+      ;$(IncludePath);
+    </IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;OS_DESKTOP;_MBCS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;OS_DESKTOP;_MBCS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="AsCollision\CollisionNode.h" />
+    <ClInclude Include="AsCollision\CollisionScene.h" />
+    <ClInclude Include="AsRenderer\Backend\GLES2\RendererBackendGLES2.h" />
+    <ClInclude Include="AsRenderer\Backend\RendererBackend.h" />
+    <ClInclude Include="AsRenderer\Frontend\GraphicsNode.h" />
+    <ClInclude Include="AsRenderer\Frontend\GraphicsScene.h" />
+    <ClInclude Include="AsRenderer\Frontend\LightNode.h" />
+    <ClInclude Include="AsRenderer\Frontend\RenderQueues.h" />
+    <ClInclude Include="AsRenderer\Frontend\StaticMeshNode.h" />
+    <ClInclude Include="Engine.h" />
+    <ClInclude Include="FixedStepController.h" />
+    <ClInclude Include="GameControllerBase.h" />
+    <ClInclude Include="Game\Entities\Entity.h" />
+    <ClInclude Include="Game\Entities\EntityManager.h" />
+    <ClInclude Include="Game\Entities\GameUtil.h" />
+    <ClInclude Include="Game\Entities\Game\LevelSpawners\HackathonLevelSpawner.h" />
+    <ClInclude Include="Game\Entities\Game\LevelSpawners\LevelSpawnerBase.h" />
+    <ClInclude Include="Game\Entities\Game\Projectiles\Bullet.h" />
+    <ClInclude Include="Game\Entities\Game\Projectiles\Projectile.h" />
+    <ClInclude Include="Game\Entities\Game\Ships\Fighter.h" />
+    <ClInclude Include="Game\Entities\Game\Ships\ShipBase.h" />
+    <ClInclude Include="Game\Entities\Game\Targetable.h" />
+    <ClInclude Include="Game\Entities\Game\Turret.h" />
+    <ClInclude Include="Game\Entities\Game\Weapons\WeaponBase.h" />
+    <ClInclude Include="Game\Entities\Updateable.h" />
+    <ClInclude Include="Game\MainController.h" />
+    <ClInclude Include="Game\SinglePlayer\SinglePlayerController.h" />
+    <ClInclude Include="Game\TestGrounds\TestGroundsController.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AsCollision\CollisionNode.cpp" />
+    <ClCompile Include="AsCollision\CollisionScene.cpp" />
+    <ClCompile Include="AsRenderer\Backend\GLES2\RendererBackendGLES2.cpp" />
+    <ClCompile Include="AsRenderer\Backend\RendererBackend.cpp" />
+    <ClCompile Include="AsRenderer\Frontend\GraphicsNode.cpp" />
+    <ClCompile Include="AsRenderer\Frontend\GraphicsScene.cpp" />
+    <ClCompile Include="AsRenderer\Frontend\LightNode.cpp" />
+    <ClCompile Include="AsRenderer\Frontend\RenderQueues.cpp" />
+    <ClCompile Include="AsRenderer\Frontend\StaticMeshNode.cpp" />
+    <ClCompile Include="FixedStepController.cpp" />
+    <ClCompile Include="Game\Entities\Entity.cpp" />
+    <ClCompile Include="Game\Entities\EntityManager.cpp" />
+    <ClCompile Include="Game\Entities\GameUtil.cpp" />
+    <ClCompile Include="Game\Entities\Game\LevelSpawners\HackathonLevelSpawner.cpp" />
+    <ClCompile Include="Game\Entities\Game\LevelSpawners\LevelSpawnerBase.cpp" />
+    <ClCompile Include="Game\Entities\Game\Projectiles\Bullet.cpp" />
+    <ClCompile Include="Game\Entities\Game\Projectiles\Projectile.cpp" />
+    <ClCompile Include="Game\Entities\Game\Ships\Fighter.cpp" />
+    <ClCompile Include="Game\Entities\Game\Ships\ShipBase.cpp" />
+    <ClCompile Include="Game\Entities\Game\Targetable.cpp" />
+    <ClCompile Include="Game\Entities\Game\Turret.cpp" />
+    <ClCompile Include="Game\MainController.cpp" />
+    <ClCompile Include="Game\SinglePlayer\SinglePlayerController.cpp" />
+    <ClCompile Include="Game\TestGrounds\TestGroundsController.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

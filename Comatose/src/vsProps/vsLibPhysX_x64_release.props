@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Label="PropertySheets" />
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <LibraryPath>$(PhysXPath)\Lib\win64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <Link>
+      <AdditionalDependencies>PhysX3Common_x64.lib;PhysX3_x64.lib;PhysX3Cooking_x64.lib;PhysX3CharacterKinematic_x64.lib;PhysXVisualDebuggerSDK.lib;PxTask.lib;PhysX3Extensions.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>COPY "$(PhysXPath)\Bin\win64\PhysX3Common_x64.dll" "$(TargetDir)"
+COPY "$(PhysXPath)\Bin\win64\PhysX3_x64.dll" "$(TargetDir)"
+COPY "$(PhysXPath)\Bin\win64\PhysX3Cooking_x64.dll" "$(TargetDir)"
+COPY "$(PhysXPath)\Bin\win64\PhysX3Gpu_x64.dll" "$(TargetDir)"
+COPY "$(PhysXPath)\Bin\win64\PhysX3CharacterKinematic_x64.dll" "$(TargetDir)"
+%(Command)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup />
+</Project>

@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="Engine.h" />
+    <ClInclude Include="FixedStepController.h" />
+    <ClInclude Include="GameControllerBase.h" />
+    <ClInclude Include="AsRenderer\Frontend\GraphicsNode.h">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClInclude>
+    <ClInclude Include="AsRenderer\Frontend\GraphicsScene.h">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClInclude>
+    <ClInclude Include="AsRenderer\Frontend\LightNode.h">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClInclude>
+    <ClInclude Include="AsRenderer\Frontend\RenderQueues.h">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClInclude>
+    <ClInclude Include="AsRenderer\Frontend\StaticMeshNode.h">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClInclude>
+    <ClInclude Include="AsRenderer\Backend\RendererBackend.h">
+      <Filter>AsRenderer\Backend</Filter>
+    </ClInclude>
+    <ClInclude Include="AsRenderer\Backend\GLES2\RendererBackendGLES2.h">
+      <Filter>AsRenderer\Backend\GLES2</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\MainController.h">
+      <Filter>Game</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\Entities\Entity.h">
+      <Filter>Game\Entities</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\Entities\EntityManager.h">
+      <Filter>Game\Entities</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\Entities\GameUtil.h">
+      <Filter>Game\Entities</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\TestGrounds\TestGroundsController.h">
+      <Filter>Game\TestGrounds</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SinglePlayer\SinglePlayerController.h">
+      <Filter>Game\SinglePlayer</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\Entities\Updateable.h" />
+    <ClInclude Include="Game\Entities\Game\Targetable.h" />
+    <ClInclude Include="Game\Entities\Game\Turret.h" />
+    <ClInclude Include="Game\Entities\Game\LevelSpawners\HackathonLevelSpawner.h" />
+    <ClInclude Include="Game\Entities\Game\LevelSpawners\LevelSpawnerBase.h" />
+    <ClInclude Include="Game\Entities\Game\Ships\Fighter.h" />
+    <ClInclude Include="Game\Entities\Game\Ships\ShipBase.h" />
+    <ClInclude Include="Game\Entities\Game\Weapons\WeaponBase.h" />
+    <ClInclude Include="AsCollision\CollisionNode.h" />
+    <ClInclude Include="AsCollision\CollisionScene.h" />
+    <ClInclude Include="Game\Entities\Game\Projectiles\Projectile.h" />
+    <ClInclude Include="Game\Entities\Game\Projectiles\Bullet.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="FixedStepController.cpp" />
+    <ClCompile Include="AsRenderer\Frontend\GraphicsNode.cpp">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClCompile>
+    <ClCompile Include="AsRenderer\Frontend\GraphicsScene.cpp">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClCompile>
+    <ClCompile Include="AsRenderer\Frontend\LightNode.cpp">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClCompile>
+    <ClCompile Include="AsRenderer\Frontend\RenderQueues.cpp">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClCompile>
+    <ClCompile Include="AsRenderer\Frontend\StaticMeshNode.cpp">
+      <Filter>AsRenderer\Frontend</Filter>
+    </ClCompile>
+    <ClCompile Include="AsRenderer\Backend\RendererBackend.cpp">
+      <Filter>AsRenderer\Backend</Filter>
+    </ClCompile>
+    <ClCompile Include="AsRenderer\Backend\GLES2\RendererBackendGLES2.cpp">
+      <Filter>AsRenderer\Backend\GLES2</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\MainController.cpp">
+      <Filter>Game</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\Entities\Entity.cpp">
+      <Filter>Game\Entities</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\Entities\EntityManager.cpp">
+      <Filter>Game\Entities</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\Entities\GameUtil.cpp">
+      <Filter>Game\Entities</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\TestGrounds\TestGroundsController.cpp">
+      <Filter>Game\TestGrounds</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\SinglePlayer\SinglePlayerController.cpp">
+      <Filter>Game\SinglePlayer</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\Entities\Game\Targetable.cpp" />
+    <ClCompile Include="Game\Entities\Game\Turret.cpp" />
+    <ClCompile Include="Game\Entities\Game\LevelSpawners\HackathonLevelSpawner.cpp" />
+    <ClCompile Include="Game\Entities\Game\LevelSpawners\LevelSpawnerBase.cpp" />
+    <ClCompile Include="Game\Entities\Game\Ships\Fighter.cpp" />
+    <ClCompile Include="Game\Entities\Game\Ships\ShipBase.cpp" />
+    <ClCompile Include="AsCollision\CollisionNode.cpp" />
+    <ClCompile Include="AsCollision\CollisionScene.cpp" />
+    <ClCompile Include="Game\Entities\Game\Projectiles\Bullet.cpp" />
+    <ClCompile Include="Game\Entities\Game\Projectiles\Projectile.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Game">
+      <UniqueIdentifier>{bc80f531-e5b6-4b77-a6c6-81121c7e035a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AsRenderer">
+      <UniqueIdentifier>{2589162c-2d22-4b40-a06c-5fb9630c694d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AsRenderer\Frontend">
+      <UniqueIdentifier>{215f7e04-9151-40cc-a98c-897ad3b64a4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AsRenderer\Backend">
+      <UniqueIdentifier>{ca9197a0-a3a9-4fd2-98dc-a91c59817150}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AsRenderer\Backend\GLES2">
+      <UniqueIdentifier>{9694b218-a0fe-4ffe-b7be-2a0e1618df6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\TestGrounds">
+      <UniqueIdentifier>{a37fa44f-8de0-464e-9eb5-7f9fc9eaa88c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\Entities">
+      <UniqueIdentifier>{9baec4e6-7c80-4626-8c8f-70f20a649975}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\Entities\Game">
+      <UniqueIdentifier>{469bb520-269d-44d2-bba5-409b3eb70b51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\SinglePlayer">
+      <UniqueIdentifier>{ef62c11a-d481-4aee-9eaa-1f5ea379b432}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

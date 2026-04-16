@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 2.68.0 r58537</authoring_tool>
+    </contributor>
+    <created>2013-10-20T12:24:56</created>
+    <modified>2013-10-20T12:24:56</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_images/>
+  <library_effects>
+    <effect id="meshes_Hangar_sflgrate2a_illmat-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color sid="ambient">0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color sid="diffuse">0.64 0.64 0.64 1</color>
+            </diffuse>
+            <specular>
+              <color sid="specular">0.5 0.5 0.5 1</color>
+            </specular>
+            <shininess>
+              <float sid="shininess">50</float>
+            </shininess>
+            <index_of_refraction>
+              <float sid="index_of_refraction">1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+        <extra>
+          <technique profile="GOOGLEEARTH">
+            <double_sided>1</double_sided>
+          </technique>
+        </extra>
+      </profile_COMMON>
+      <extra><technique profile="MAX3D"><double_sided>1</double_sided></technique></extra>
+    </effect>
+  </library_effects>
+  <library_materials>
+    <material id="meshes_Hangar_sflgrate2a_illmat-material" name="meshes_Hangar_sflgrate2a_illmat">
+      <instance_effect url="#meshes_Hangar_sflgrate2a_illmat-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="testMeshes_Column_0_Broken-mesh" name="testMeshes/Column_0_Broken">
+      <mesh>
+        <source id="testMeshes_Column_0_Broken-mesh-positions">
+          <float_array id="testMeshes_Column_0_Broken-mesh-positions-array" count="72">0 0 -1 0 2 -1 0.5 0 -0.8660254 0.5 2 -0.8660255 0.8660255 0 -0.5 0.8660255 2 -0.5000001 1 0 0 1 2 0 0.8660254 0 0.5000001 0.8660254 2 0.5 0.5000001 0 0.8660254 0.5000001 2 0.4503129 1.50996e-7 0 1 0.3040754 2 1 -0.4999998 0 0.8660255 -0.4999998 2 0.8660255 -0.8660252 0 0.5000003 -0.8660252 2 0.5000002 -1 0 4.64912e-7 -0.3851605 1.059721 4.1859e-7 -0.8660257 0 -0.4999995 -0.8660257 2 -0.4999996 -0.5000006 0 -0.8660251 -0.5000006 2.455719 -0.8660252</float_array>
+          <technique_common>
+            <accessor source="#testMeshes_Column_0_Broken-mesh-positions-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="testMeshes_Column_0_Broken-mesh-normals">
+          <float_array id="testMeshes_Column_0_Broken-mesh-normals-array" count="102">0.2588191 0 -0.9659258 0.7071067 0 -0.7071068 0.9659258 0 -0.2588189 0.9659258 0 0.2588191 0.7071068 0 0.7071068 0.2537552 0.1968454 0.947027 -0.2586187 0.03931975 0.9651789 -0.7071066 0 0.707107 -0.9659257 0 0.2588195 -0.4244512 0.2462624 0.8713185 0.4797002 0.2820494 0.8308646 -0.2588194 0 -0.9659258 -0.7071073 0 -0.7071062 0.2588192 0 -0.9659257 0.7071067 0 -0.7071068 0.9659258 0 -0.2588189 0.9659258 0 0.2588191 -0.1317483 0.2017326 0.9705392 0.932441 -0.1417661 0.3323495 -0.1643536 0 0.9864014 -0.7071066 0 0.707107 -0.4244514 0.2462624 -0.8713184 -0.965926 0 -0.2588186 0.406495 0.5822783 0.7040695 0 1 0 0 1 0 0 1 0 0.5690466 0.5936088 -0.569047 -0.2992236 0.6263983 -0.719785 -0.7621704 0.5916528 0.2627606 0 1 0 0 1 0 -0.2588194 0 -0.9659258 -0.7071073 0 -0.7071063</float_array>
+          <technique_common>
+            <accessor source="#testMeshes_Column_0_Broken-mesh-normals-array" count="34" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="testMeshes_Column_0_Broken-mesh-map-0">
+          <float_array id="testMeshes_Column_0_Broken-mesh-map-0-array" count="204">0.5 0.5 0.5 1.5 0.4166666 0.5 0.4166666 0.5 0.4166666 1.5 0.3333333 0.5 0.3333333 0.5 0.3333333 1.5 0.25 0.5 0.25 0.5 0.25 1.5 0.1666666 0.5 0.1666666 0.5 0.1666666 1.5 0.08333331 0.5 0.08333331 0.5 0.08333331 1.5 0 0.5 1 0.5 1 1.5 0.9166667 0.5 0.9166667 0.5 0.9166667 1.5 0.8333334 0.5 0.8333334 0.5 0.8333334 1.5 0.7500001 0.5 0.7500001 0.5 0.7500001 1.5 0.6666668 1.5 0.5 1 0.2499997 0.9330126 0.06698715 0.7499998 0.5833334 0.5 0.5833334 1.5 0.5 0.5 0.6666668 0.5 0.6666668 1.5 0.5833334 1.5 0.5 1.5 0.4166666 1.5 0.4166666 0.5 0.4166666 1.5 0.3333333 1.5 0.3333333 0.5 0.3333333 1.5 0.25 1.5 0.25 0.5 0.25 1.5 0.1666666 1.5 0.1666666 0.5 0.1666666 1.5 0.08333331 1.5 0.08333331 0.5 0.08333331 1.5 0 1.5 0 0.5 1 1.5 0.9166667 1.5 0.9166667 0.5 0.9166667 1.5 0.8333334 1.5 0.8333334 0.5 0.8333334 1.5 0.7500001 1.5 0.7500001 0.5 0.6666668 0.5 0.7500001 0.5 0.6666668 1.5 0.5 1 0.06698715 0.7499998 0 0.4999998 1 0.5 0.75 0.06698727 0.9330127 0.25 0.75 0.06698727 0.2500001 0.06698721 0.5000001 0 0.9330127 0.75 0.75 0.06698727 1 0.5 0.2500001 0.06698721 0 0.4999998 0.06698739 0.2499998 0.75 0.06698727 0 0.4999998 0.2500001 0.06698721 0.5 1 0 0.4999998 0.75 0.06698727 0.75 0.9330127 0.5 1 0.75 0.06698727 0.9330127 0.75 0.75 0.9330127 0.75 0.06698727 0.5833334 1.5 0.5 1.5 0.5 0.5 0.5833334 0.5 0.6666668 0.5 0.5833334 1.5</float_array>
+          <technique_common>
+            <accessor source="#testMeshes_Column_0_Broken-mesh-map-0-array" count="102" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="testMeshes_Column_0_Broken-mesh-vertices">
+          <input semantic="POSITION" source="#testMeshes_Column_0_Broken-mesh-positions"/>
+        </vertices>
+        <polylist material="meshes_Hangar_sflgrate2a_illmat-material" count="34">
+          <input semantic="VERTEX" source="#testMeshes_Column_0_Broken-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#testMeshes_Column_0_Broken-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#testMeshes_Column_0_Broken-mesh-map-0" offset="2" set="0"/>
+          <vcount>3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 </vcount>
+          <p>0 0 0 1 0 1 2 0 2 2 1 3 3 1 4 4 1 5 4 2 6 5 2 7 6 2 8 6 3 9 7 3 10 8 3 11 8 4 12 9 4 13 10 4 14 10 5 15 11 5 16 12 5 17 12 6 18 13 6 19 14 6 20 14 7 21 15 7 22 16 7 23 16 8 24 17 8 25 18 8 26 18 9 27 19 9 28 21 9 29 1 10 30 23 10 31 21 10 32 22 11 33 23 11 34 0 11 35 20 12 36 21 12 37 23 12 38 1 13 39 3 13 40 2 13 41 3 14 42 5 14 43 4 14 44 5 15 45 7 15 46 6 15 47 7 16 48 9 16 49 8 16 50 9 17 51 11 17 52 10 17 53 11 18 54 13 18 55 12 18 56 13 19 57 15 19 58 14 19 59 15 20 60 17 20 61 16 20 62 17 21 63 19 21 64 18 21 65 20 22 66 18 22 67 21 22 68 1 23 69 21 23 70 19 23 71 7 24 72 11 24 73 9 24 74 11 25 75 15 25 76 13 25 77 5 26 78 11 26 79 7 26 80 15 27 81 19 27 82 17 27 83 11 28 84 19 28 85 15 28 86 1 29 87 19 29 88 11 29 89 3 30 90 1 30 91 11 30 92 5 31 93 3 31 94 11 31 95 23 32 96 1 32 97 0 32 98 22 33 99 20 33 100 23 33 101</p>
+        </polylist>
+      </mesh>
+      <extra><technique profile="MAYA"><double_sided>1</double_sided></technique></extra>
+    </geometry>
+  </library_geometries>
+  <library_controllers/>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="testMeshes_Column_0_Broken" name="testMeshes_Column_0_Broken" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#testMeshes_Column_0_Broken-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="meshes_Hangar_sflgrate2a_illmat-material" target="#meshes_Hangar_sflgrate2a_illmat-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

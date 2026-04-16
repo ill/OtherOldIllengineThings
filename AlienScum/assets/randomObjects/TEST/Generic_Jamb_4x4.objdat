@@ -1,0 +1,11 @@
+1
+mesh
+1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1
+testMeshes/Generic_Jamb_4x4
+3
+meshes/Hangar/sofloor3.illmat
+meshes/Hangar/anustubescroll.illmat
+meshes/Hangar/sflgrate2a.illmat

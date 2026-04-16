@@ -1,0 +1,3 @@
+diffuseMap meshes/Hangar/enwall5.tga
+specularMap meshes/Hangar/enwall5_s.tga
+normalMap meshes/Hangar/enwall5_local.tga

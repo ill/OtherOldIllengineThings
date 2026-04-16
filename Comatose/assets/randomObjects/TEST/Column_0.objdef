@@ -1,0 +1,14 @@
+<objdef name="Column 0"
+    forceChoose="true">
+    
+    <objdat
+        path="randomObjects/TEST/Column_0.objdat"
+        probability="97"
+    />
+    
+    <objdat
+        path="randomObjects/TEST/Column_0_Broken.objdat"
+        probability="3"
+    />
+
+</objdef>

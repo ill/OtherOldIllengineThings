@@ -1,0 +1,14 @@
+sphere
+radius 2.0
+
+sphere
+radius 2.0
+
+box
+halfExtents 2.5 2.0 1.5
+
+capsule
+radius 1.0
+halfHeight 0.25
+
+convexMesh

@@ -1,0 +1,3 @@
+diffuseMap meshes/Hangar/boney.tga
+specularMap meshes/Hangar/boney_s.tga
+normalMap meshes/Hangar/boney_local.tga

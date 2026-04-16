@@ -1,0 +1,4 @@
+<theme 
+    name="Test"
+    baseObjDef="randomObjects/TEST/TestBase.objdef" 
+/>
